@@ -1,0 +1,14 @@
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\bin\Debug\net10.0\FractionCalculator.exe
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\bin\Debug\net10.0\FractionCalculator.deps.json
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\bin\Debug\net10.0\FractionCalculator.runtimeconfig.json
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\bin\Debug\net10.0\FractionCalculator.dll
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\bin\Debug\net10.0\FractionCalculator.pdb
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.AssemblyInfoInputs.cache
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.AssemblyInfo.cs
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.csproj.CoreCompileInputs.cache
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.dll
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\refint\FractionCalculator.dll
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.pdb
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\FractionCalculator.genruntimeconfig.cache
+D:\admin\Desktop\college_files\code\c-sh\FractionCalculator\obj\Debug\net10.0\ref\FractionCalculator.dll
